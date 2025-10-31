@@ -1,0 +1,73 @@
+:root{
+  --brand:#e63946;
+  --muted:#6c757d;
+  --bg:#fff8f0;
+}
+
+body{
+  font-family: Inter, system-ui, Arial, sans-serif;
+  background: var(--bg);
+}
+
+/* Hero */
+.hero{
+  background-image: url("https://images.unsplash.com/photo-1548943487-a2e4e18d1a5b?auto=format&fit=crop&w=1600&q=60");
+  background-size: cover;
+  background-position: center;
+  height: 40vh;
+  display: flex;
+  align-items: center;
+}
+
+/* Product card hover */
+.product-card{
+  transition: transform .22s, box-shadow .22s;
+}
+.product-card:focus,
+.product-card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 10px 22px rgba(0,0,0,0.18);
+  outline: 3px solid rgba(230,57,70,0.12);
+}
+
+/* img style */
+.product-img{
+  height:160px;
+  object-fit:cover;
+}
+
+/* Buttons */
+.btn-outline-primary{
+  border-color: var(--brand);
+  color: var(--brand);
+}
+.btn-outline-primary:hover{
+  background: var(--brand);
+  color:#fff;
+}
+
+/* Price color */
+.product-price{
+  color: #2e8b57; /* verde */
+}
+
+/* Small screens spacing for form */
+@media (max-width: 575px){
+  .product-img{ height:140px; }
+}
+
+/* Carrito list */
+#cart-list .list-group-item{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+/* Hidden helper for accessibility focus */
+.visually-hidden-focusable:focus{
+  position:static;
+  width:auto;
+  height:auto;
+  overflow:visible;
+  clip:auto;
+}
